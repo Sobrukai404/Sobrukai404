@@ -54,7 +54,7 @@
 <div align="center">
   <a href="https://open.spotify.com/user/31zqvqaxx7vvugtaedmpmmyoz6bq">
     <img
-      src="![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31zqvqaxx7vvugtaedmpmmyoz6bq)"
+      src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31zqvqaxx7vvugtaedmpmmyoz6bq"
       alt="Spotify recently played"
     />
   </a>
